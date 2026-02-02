@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { parseOPML, getCategories } from "@/lib/opml-parser";
 import { fetchOPML } from "@/lib/fetch-opml";
 import type { OPMLData } from "@/types/opml";
-import { Upload, Rss, Share2, Check } from "lucide-react";
+import { Upload, Rss, Share2, Check, Github } from "lucide-react";
 
 function App() {
   const [data, setData] = useState<OPMLData | null>(null);
@@ -127,7 +127,15 @@ function App() {
 
   if (!data) {
     return (
-      <div className="min-h-screen flex flex-col items-center justify-center p-8">
+      <div className="min-h-screen flex flex-col items-center justify-center p-8 relative">
+        <a
+          href="https://github.com/siygle/easy-opml-viewer"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="absolute top-4 right-4 text-muted-foreground hover:text-foreground transition-colors"
+        >
+          <Github className="w-6 h-6" />
+        </a>
         <div className="text-center mb-8">
           <div className="flex items-center justify-center gap-3 mb-4">
             <Rss className="w-10 h-10 text-primary" />
@@ -155,6 +163,15 @@ function App() {
             <StatsBar feeds={data.feeds} filteredCount={filteredFeeds.length} />
           </div>
           <div className="flex gap-2">
+            <Button variant="outline" size="icon" asChild>
+              <a
+                href="https://github.com/siygle/easy-opml-viewer"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Github className="w-4 h-4" />
+              </a>
+            </Button>
             {sourceUrl && (
               <Button variant="outline" onClick={handleShare}>
                 {copied ? (
