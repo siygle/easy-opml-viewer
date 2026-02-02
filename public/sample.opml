@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Sample RSS Feeds</title>
+  </head>
+  <body>
+    <outline text="Technology" title="Technology">
+      <outline type="rss" text="Hacker News" title="Hacker News"
+               xmlUrl="https://news.ycombinator.com/rss"
+               htmlUrl="https://news.ycombinator.com"
+               description="Links for the intellectually curious" />
+      <outline type="rss" text="TechCrunch" title="TechCrunch"
+               xmlUrl="https://techcrunch.com/feed/"
+               htmlUrl="https://techcrunch.com"
+               description="Startup and Technology News" />
+      <outline type="rss" text="The Verge" title="The Verge"
+               xmlUrl="https://www.theverge.com/rss/index.xml"
+               htmlUrl="https://www.theverge.com"
+               description="Tech, science, art, and culture" />
+    </outline>
+    <outline text="Programming" title="Programming">
+      <outline type="rss" text="CSS-Tricks" title="CSS-Tricks"
+               xmlUrl="https://css-tricks.com/feed/"
+               htmlUrl="https://css-tricks.com"
+               description="Tips, tricks, and techniques on using CSS" />
+      <outline type="rss" text="Smashing Magazine" title="Smashing Magazine"
+               xmlUrl="https://www.smashingmagazine.com/feed/"
+               htmlUrl="https://www.smashingmagazine.com"
+               description="For professional web designers and developers" />
+    </outline>
+    <outline text="News" title="News">
+      <outline type="rss" text="BBC News" title="BBC News"
+               xmlUrl="https://feeds.bbci.co.uk/news/rss.xml"
+               htmlUrl="https://www.bbc.com/news" />
+      <outline type="rss" text="Reuters" title="Reuters"
+               xmlUrl="https://www.reutersagency.com/feed/"
+               htmlUrl="https://www.reuters.com" />
+    </outline>
+  </body>
+</opml>
