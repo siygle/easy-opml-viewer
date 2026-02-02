@@ -1,4 +1,4 @@
-const CORS_PROXY = "https://corsproxy.io/?";
+const CORS_PROXY = "https://api.allorigins.win/raw?url=";
 
 export async function fetchOPML(url: string): Promise<string> {
   const proxyUrl = `${CORS_PROXY}${encodeURIComponent(url)}`;
